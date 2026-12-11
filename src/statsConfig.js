@@ -16,6 +16,7 @@ export const ERROR_STATS = [
   { key: "receptionErrors", label: "接球失誤", dot: "dot-reception", btn: "reception" },
   { key: "settingErrors", label: "舉球失誤", dot: "dot-set", btn: "set" },
   { key: "netErrors", label: "觸網失誤", dot: "dot-net", btn: "net" },
+  { key: "blockErrors", label: "攔網失誤", dot: "dot-block-err", btn: "block-err" },
 ];
 
 export const ALL_STATS = [...SCORE_STATS, ...ERROR_STATS];

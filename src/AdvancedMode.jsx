@@ -150,6 +150,7 @@ const ADV_STYLES = `
 .adv-modal-btn.plus.reception { background: #e58fd0; color: #0e2a3f; }
 .adv-modal-btn.plus.set { background: #f2c85c; color: #0e2a3f; }
 .adv-modal-btn.plus.net { background: #d97757; color: #fff; }
+.adv-modal-btn.plus.block-err { background: #7a5cc4; color: #fff; }
 `;
 
 export default function AdvancedMode({ players, setPlayers, onBack }) {

@@ -92,6 +92,7 @@ const STYLES = `
 .dot-reception { background: #e58fd0; }
 .dot-set { background: #f2c85c; }
 .dot-net { background: #d97757; }
+.dot-block-err { background: #7a5cc4; }
 
 .vb-stat-ctrl { display: flex; align-items: center; gap: 8px; }
 .vb-count { min-width: 20px; text-align: center; font-family: 'Oswald', sans-serif; font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -110,6 +111,7 @@ const STYLES = `
 .vb-btn-plus.reception { background: #e58fd0; color: #0e2a3f; }
 .vb-btn-plus.set { background: #f2c85c; color: #0e2a3f; }
 .vb-btn-plus.net { background: #d97757; color: #fff; }
+.vb-btn-plus.block-err { background: #7a5cc4; color: #fff; }
 .vb-btn-plus:hover { filter: brightness(1.1); }
 
 .vb-footer { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
